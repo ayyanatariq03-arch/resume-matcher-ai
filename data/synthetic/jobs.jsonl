@@ -1,0 +1,60 @@
+{"job_id":"J001","title":"AI Intern","required_skills":["JavaScript","SQL","python ","Data Analysis","NodeJS"],"preferred_skills":["Machine Learning","C++","Excel"],"created_at":"2025-07-19T04:33:46Z"}
+{"job_id":"J002","title":"ML Engineer","required_skills":["SQL","Git","React","Machine Learning"],"preferred_skills":["Data Analysis","scikit-learn"],"created_at":"2025-12-11T21:24:02Z"}
+{"job_id":"J003","title":"Data Analyst","required_skills":["JavaScript","Excel","HTML"],"preferred_skills":[],"created_at":"2025-11-10T05:34:16Z"}
+{"job_id":"J004","title":"Software Engineer","required_skills":["Node.js","Data Analysis","C++","scikit-learn"],"preferred_skills":["CSS"],"created_at":"2025-09-11T02:52:16Z"}
+{"job_id":"J005","title":"SQL Developer","required_skills":["NodeJS","HTML","SQL","Machine Learning"],"preferred_skills":["FastAPI","python "],"created_at":"2025-11-06T23:20:15Z"}
+{"job_id":"J006","title":"SQL Developer","required_skills":["JavaScript","Node.js","Machine Learning"],"preferred_skills":["Python","Data Analysis"],"created_at":"2025-07-21T01:39:18Z"}
+{"job_id":"J007","title":"Full Stack Developer","required_skills":["NodeJS","Excel","CSS","Machine Learning"],"preferred_skills":[],"created_at":"2025-12-08T19:51:49Z"}
+{"job_id":"J008","title":"Backend Developer","required_skills":["CSS","C++","Java","FastAPI"],"preferred_skills":["HTML","python ","Python"],"created_at":"2025-08-10T16:00:19Z"}
+{"job_id":"J009","title":"Software Engineer","required_skills":["C++","Git","Java","Node.js","CSS"],"preferred_skills":["Data Analysis"],"created_at":"2025-09-20T12:34:28Z"}
+{"job_id":"J010","title":"Frontend Developer","required_skills":["JavaScript","scikit-learn","HTML","Git","python "],"preferred_skills":["Machine Learning","SQL"],"created_at":"2025-09-07T16:22:09Z"}
+{"job_id":"J011","title":"Junior Data Scientist","required_skills":["JavaScript","Java","Python"],"preferred_skills":["Data Analysis","FastAPI"],"created_at":"2025-10-16T09:02:21Z"}
+{"job_id":"J012","title":"Full Stack Developer","required_skills":["Machine Learning","Data Analysis","Java"],"preferred_skills":["CSS"],"created_at":"2025-10-28T18:09:33Z"}
+{"job_id":"J013","title":"Frontend Developer","required_skills":["C++","Python","python ","NodeJS"],"preferred_skills":["Node.js","FastAPI","HTML"],"created_at":"2025-07-13T01:50:24Z"}
+{"job_id":"J014","title":"Data Analyst","required_skills":["C++","Data Analysis","JavaScript","HTML"],"preferred_skills":[],"created_at":"2025-10-19T04:52:35Z"}
+{"job_id":"J015","title":"Python Developer","required_skills":["scikit-learn","FastAPI","Node.js","Python"],"preferred_skills":["Excel","Machine Learning","JavaScript"],"created_at":"2025-10-01T20:08:32Z"}
+{"job_id":"J016","title":"SQL Developer","required_skills":["SQL","FastAPI","HTML","React"],"preferred_skills":["Git","Excel"],"created_at":"2025-07-31T04:41:04Z"}
+{"job_id":"J017","title":"AI Intern","required_skills":["FastAPI","scikit-learn"],"preferred_skills":["Node.js","Git"],"created_at":"2025-08-06T07:14:50Z"}
+{"job_id":"J018","title":"Full Stack Developer","required_skills":["Data Analysis","python ","Python","Git","SQL"],"preferred_skills":["scikit-learn","Machine Learning"],"created_at":"2025-08-08T22:04:23Z"}
+{"job_id":"J019","title":"SQL Developer","required_skills":["Machine Learning","Data Analysis","SQL"],"preferred_skills":["Excel","Node.js","scikit-learn"],"created_at":"2025-09-25T18:28:14Z"}
+{"job_id":"J020","title":"Data Analyst","required_skills":["CSS","C++","Excel","Python","Node.js"],"preferred_skills":["HTML","FastAPI"],"created_at":"2025-09-17T22:54:38Z"}
+{"job_id":"J021","title":"Python Developer","required_skills":["C++","HTML"],"preferred_skills":["Machine Learning"],"created_at":"2025-10-31T06:12:29Z"}
+{"job_id":"J022","title":"Frontend Developer","required_skills":["JavaScript","React","Python","CSS","scikit-learn"],"preferred_skills":[],"created_at":"2025-07-05T16:03:27Z"}
+{"job_id":"J023","title":"Junior Data Scientist","required_skills":["Excel","JavaScript","NodeJS","scikit-learn"],"preferred_skills":["Machine Learning"],"created_at":"2025-12-04T17:10:14Z"}
+{"job_id":"J024","title":"Full Stack Developer","required_skills":["JavaScript","NodeJS"],"preferred_skills":["Machine Learning","HTML"],"created_at":"2025-09-19T06:18:19Z"}
+{"job_id":"J025","title":"SQL Developer","required_skills":["Machine Learning","scikit-learn","Data Analysis","FastAPI","C++"],"preferred_skills":["React","Java"],"created_at":"2025-09-02T10:09:29Z"}
+{"job_id":"J026","title":"Full Stack Developer","required_skills":["React","CSS","FastAPI","JavaScript"],"preferred_skills":["NodeJS"],"created_at":"2025-10-31T12:41:58Z"}
+{"job_id":"J027","title":"Junior Data Scientist","required_skills":["CSS","Java","Data Analysis","Machine Learning"],"preferred_skills":["NodeJS","SQL","Node.js"],"created_at":"2025-07-11T10:28:20Z"}
+{"job_id":"J028","title":"Full Stack Developer","required_skills":["scikit-learn","Git"],"preferred_skills":["Java","Data Analysis"],"created_at":"2025-11-15T09:52:17Z"}
+{"job_id":"J029","title":"Frontend Developer","required_skills":["JavaScript","Java","CSS","scikit-learn"],"preferred_skills":["Python"],"created_at":"2025-12-19T19:20:04Z"}
+{"job_id":"J030","title":"Software Engineer","required_skills":["React","python ","C++"],"preferred_skills":["Excel","CSS","SQL"],"created_at":"2025-12-22T05:00:18Z"}
+{"job_id":"J031","title":"Full Stack Developer","required_skills":["Node.js","Excel"],"preferred_skills":["scikit-learn","Java","Git"],"created_at":"2025-09-12T11:41:36Z"}
+{"job_id":"J032","title":"AI Intern","required_skills":["python ","SQL","Machine Learning","CSS"],"preferred_skills":["C++"],"created_at":"2025-07-10T06:22:26Z"}
+{"job_id":"J033","title":"ML Engineer","required_skills":["Node.js","python ","Excel","NodeJS","FastAPI"],"preferred_skills":["Data Analysis","React","Python"],"created_at":"2025-07-03T10:51:50Z"}
+{"job_id":"J034","title":"AI Intern","required_skills":["Machine Learning","CSS"],"preferred_skills":["HTML","React","SQL"],"created_at":"2025-11-07T17:02:24Z"}
+{"job_id":"J035","title":"Backend Developer","required_skills":["NodeJS","Java","Node.js","SQL"],"preferred_skills":["C++","JavaScript","Python"],"created_at":"2025-09-25T10:44:29Z"}
+{"job_id":"J036","title":"AI Intern","required_skills":["Node.js","FastAPI","Excel"],"preferred_skills":["NodeJS","python ","React"],"created_at":"2025-12-19T03:28:22Z"}
+{"job_id":"J037","title":"Python Developer","required_skills":["JavaScript","C++","Node.js"],"preferred_skills":["NodeJS"],"created_at":"2025-10-07T08:34:30Z"}
+{"job_id":"J038","title":"Backend Developer","required_skills":["HTML","Machine Learning","JavaScript","CSS","scikit-learn"],"preferred_skills":[],"created_at":"2025-12-15T13:05:27Z"}
+{"job_id":"J039","title":"ML Engineer","required_skills":["python ","Java","React"],"preferred_skills":["CSS","Excel"],"created_at":"2025-11-06T11:19:20Z"}
+{"job_id":"J040","title":"Frontend Developer","required_skills":["CSS","scikit-learn"],"preferred_skills":["SQL"],"created_at":"2025-10-31T05:34:38Z"}
+{"job_id":"J041","title":"Frontend Developer","required_skills":["scikit-learn","Excel","Data Analysis","HTML","React"],"preferred_skills":["Git"],"created_at":"2025-11-30T02:58:50Z"}
+{"job_id":"J042","title":"AI Intern","required_skills":["Data Analysis","scikit-learn","python ","CSS","Git"],"preferred_skills":[],"created_at":"2025-11-07T07:21:37Z"}
+{"job_id":"J043","title":"Data Analyst","required_skills":["Node.js","Machine Learning","Excel"],"preferred_skills":["FastAPI","Java","Git"],"created_at":"2025-11-27T17:47:51Z"}
+{"job_id":"J044","title":"Full Stack Developer","required_skills":["Data Analysis","Git"],"preferred_skills":[],"created_at":"2025-08-03T18:41:12Z"}
+{"job_id":"J045","title":"Python Developer","required_skills":["Git","python ","HTML","React","Machine Learning"],"preferred_skills":["CSS","Node.js"],"created_at":"2025-07-01T07:56:00Z"}
+{"job_id":"J046","title":"Data Analyst","required_skills":["python ","Excel"],"preferred_skills":["CSS","Python"],"created_at":"2025-07-18T17:11:15Z"}
+{"job_id":"J047","title":"ML Engineer","required_skills":["CSS","Excel"],"preferred_skills":["Git"],"created_at":"2025-12-12T23:30:56Z"}
+{"job_id":"J048","title":"Data Analyst","required_skills":["scikit-learn","FastAPI","React","Excel","NodeJS"],"preferred_skills":["C++","Data Analysis","Machine Learning"],"created_at":"2025-08-04T23:47:40Z"}
+{"job_id":"J049","title":"Frontend Developer","required_skills":["Java","Node.js","HTML","NodeJS"],"preferred_skills":["Python"],"created_at":"2025-07-06T10:51:47Z"}
+{"job_id":"J050","title":"Software Engineer","required_skills":["Excel","FastAPI","Data Analysis","Java","Git"],"preferred_skills":["SQL","Node.js","JavaScript"],"created_at":"2025-07-29T01:10:22Z"}
+{"job_id":"J051","title":"Full Stack Developer","required_skills":["Python","React","Java","python ","Excel"],"preferred_skills":[],"created_at":"2025-12-01T01:46:20Z"}
+{"job_id":"J052","title":"AI Intern","required_skills":["python ","FastAPI","React"],"preferred_skills":["JavaScript"],"created_at":"2025-07-15T05:06:07Z"}
+{"job_id":"J053","title":"Frontend Developer","required_skills":["React","Machine Learning","CSS","Git"],"preferred_skills":["JavaScript","SQL"],"created_at":"2025-12-17T18:58:41Z"}
+{"job_id":"J054","title":"AI Intern","required_skills":["Excel","CSS","JavaScript"],"preferred_skills":[],"created_at":"2025-11-29T06:22:35Z"}
+{"job_id":"J055","title":"AI Intern","required_skills":["C++","python ","Node.js","Machine Learning","Excel"],"preferred_skills":["React","HTML","Git"],"created_at":"2025-08-08T10:55:06Z"}
+{"job_id":"J056","title":"ML Engineer","required_skills":["Node.js","C++","Java","Excel","Git"],"preferred_skills":["CSS","Python"],"created_at":"2025-11-21T15:01:30Z"}
+{"job_id":"J057","title":"Software Engineer","required_skills":["Data Analysis","JavaScript","NodeJS","Java","C++"],"preferred_skills":["Excel"],"created_at":"2025-07-21T16:22:34Z"}
+{"job_id":"J058","title":"SQL Developer","required_skills":["SQL","NodeJS","Python","JavaScript"],"preferred_skills":["Excel","python ","Java"],"created_at":"2025-08-18T21:23:35Z"}
+{"job_id":"J059","title":"Backend Developer","required_skills":["C++","NodeJS","Excel"],"preferred_skills":["Python","Java"],"created_at":"2025-08-18T04:16:16Z"}
+{"job_id":"J060","title":"Backend Developer","required_skills":["React","NodeJS","C++","Java","HTML"],"preferred_skills":["Machine Learning","scikit-learn"],"created_at":"2025-11-14T23:37:09Z"}

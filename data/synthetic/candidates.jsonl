@@ -1,0 +1,300 @@
+{"candidate_id":"C001","city":"Lahore","years_exp":0,"raw_skills":["Python","HTML","Java","Git"],"resume_text":"Candidate with 0 years of experience. Skills: Python, HTML, Java, Git"}
+{"candidate_id":"C002","city":"Karachi","years_exp":0,"raw_skills":["SQL","Excel","Python","Git"],"resume_text":"Candidate with 0 years of experience. Skills: SQL, Excel, Python, Git"}
+{"candidate_id":"C003","city":"Multan","years_exp":2,"raw_skills":["Python","NodeJS","scikit-learn"],"resume_text":"Candidate with 2 years of experience. Skills: Python, NodeJS, scikit-learn"}
+{"candidate_id":"C004","city":"Karachi","years_exp":5,"raw_skills":["Git","HTML","FastAPI"],"resume_text":"Candidate with 5 years of experience. Skills: Git, HTML, FastAPI"}
+{"candidate_id":"C005","city":"Islamabad","years_exp":12,"raw_skills":["Machine Learning","HTML","SQL","Java"],"resume_text":"Candidate with 12 years of experience. Skills: Machine Learning, HTML, SQL, Java"}
+{"candidate_id":"C006","city":"Islamabad","years_exp":0,"raw_skills":["FastAPI"],"resume_text":"Candidate with 0 years of experience. Skills: FastAPI"}
+{"candidate_id":"C007","city":"Sahiwal","years_exp":12,"raw_skills":["python ","Git","HTML","Data Analysis"],"resume_text":"Candidate with 12 years of experience. Skills: python , Git, HTML, Data Analysis"}
+{"candidate_id":"C008","city":"Multan","years_exp":5,"raw_skills":["CSS"],"resume_text":"Candidate with 5 years of experience. Skills: CSS"}
+{"candidate_id":"C009","city":"Islamabad","years_exp":3,"raw_skills":["scikit-learn","NodeJS","Data Analysis","python ","Python"],"resume_text":"Candidate with 3 years of experience. Skills: scikit-learn, NodeJS, Data Analysis, python , Python"}
+{"candidate_id":"C010","city":"Islamabad","years_exp":2,"raw_skills":["React","Java","NodeJS","JavaScript","Data Analysis"],"resume_text":"Candidate with 2 years of experience. Skills: React, Java, NodeJS, JavaScript, Data Analysis"}
+{"candidate_id":"C011","city":"Remote","years_exp":3,"raw_skills":["scikit-learn","NodeJS"],"resume_text":"Candidate with 3 years of experience. Skills: scikit-learn, NodeJS"}
+{"candidate_id":"C012","city":"Sahiwal","years_exp":0,"raw_skills":["SQL","Node.js","HTML","scikit-learn","Java"],"resume_text":"Candidate with 0 years of experience. Skills: SQL, Node.js, HTML, scikit-learn, Java"}
+{"candidate_id":"C013","city":"Lahore","years_exp":5,"raw_skills":["React","Machine Learning"],"resume_text":"Candidate with 5 years of experience. Skills: React, Machine Learning"}
+{"candidate_id":"C014","city":"Lahore","years_exp":1,"raw_skills":["python ","Machine Learning"],"resume_text":"Candidate with 1 years of experience. Skills: python , Machine Learning"}
+{"candidate_id":"C015","city":"Sahiwal","years_exp":3,"raw_skills":["Machine Learning","NodeJS"],"resume_text":"Candidate with 3 years of experience. Skills: Machine Learning, NodeJS"}
+{"candidate_id":"C016","city":"Multan","years_exp":3,"raw_skills":["Git","JavaScript","C++","SQL","Java"],"resume_text":"Candidate with 3 years of experience. Skills: Git, JavaScript, C++, SQL, Java"}
+{"candidate_id":"C017","city":"Karachi","years_exp":1,"raw_skills":["Excel","FastAPI"],"resume_text":"Candidate with 1 years of experience. Skills: Excel, FastAPI"}
+{"candidate_id":"C018","city":"Remote","years_exp":0,"raw_skills":["SQL","python ","Excel"],"resume_text":"Candidate with 0 years of experience. Skills: SQL, python , Excel"}
+{"candidate_id":"C019","city":"Multan","years_exp":1,"raw_skills":["Excel","SQL"],"resume_text":"Candidate with 1 years of experience. Skills: Excel, SQL"}
+{"candidate_id":"C020","city":"Lahore","years_exp":3,"raw_skills":["Data Analysis","HTML","C++","Excel","Python"],"resume_text":"Candidate with 3 years of experience. Skills: Data Analysis, HTML, C++, Excel, Python"}
+{"candidate_id":"C021","city":"Sahiwal","years_exp":1,"raw_skills":["HTML","Machine Learning","python ","JavaScript"],"resume_text":"Candidate with 1 years of experience. Skills: HTML, Machine Learning, python , JavaScript"}
+{"candidate_id":"C022","city":"Remote","years_exp":3,"raw_skills":[],"resume_text":"Candidate with 3 years of experience. Skills: "}
+{"candidate_id":"C023","city":"Lahore","years_exp":2,"raw_skills":["Data Analysis","Node.js"],"resume_text":"Candidate with 2 years of experience. Skills: Data Analysis, Node.js"}
+{"candidate_id":"C024","city":"Multan","years_exp":0,"raw_skills":["CSS","NodeJS","SQL","Node.js","FastAPI"],"resume_text":"Candidate with 0 years of experience. Skills: CSS, NodeJS, SQL, Node.js, FastAPI"}
+{"candidate_id":"C025","city":"Islamabad","years_exp":8,"raw_skills":["Machine Learning","C++","Python","python ","Node.js"],"resume_text":"Candidate with 8 years of experience. Skills: Machine Learning, C++, Python, python , Node.js"}
+{"candidate_id":"C026","city":"Sahiwal","years_exp":0,"raw_skills":["React","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: React, SQL"}
+{"candidate_id":"C027","city":"Karachi","years_exp":8,"raw_skills":["JavaScript","Data Analysis","Machine Learning","React"],"resume_text":"Candidate with 8 years of experience. Skills: JavaScript, Data Analysis, Machine Learning, React"}
+{"candidate_id":"C028","city":"Remote","years_exp":8,"raw_skills":["Excel","NodeJS"],"resume_text":"Candidate with 8 years of experience. Skills: Excel, NodeJS"}
+{"candidate_id":"C029","city":"Multan","years_exp":1,"raw_skills":["CSS","FastAPI","Machine Learning","Git"],"resume_text":"Candidate with 1 years of experience. Skills: CSS, FastAPI, Machine Learning, Git"}
+{"candidate_id":"C030","city":"Multan","years_exp":1,"raw_skills":["React","Data Analysis","python "],"resume_text":"Candidate with 1 years of experience. Skills: React, Data Analysis, python "}
+{"candidate_id":"C031","city":"Lahore","years_exp":3,"raw_skills":["React","Python","python "],"resume_text":"Candidate with 3 years of experience. Skills: React, Python, python "}
+{"candidate_id":"C032","city":"Karachi","years_exp":0,"raw_skills":["python ","Machine Learning"],"resume_text":"Candidate with 0 years of experience. Skills: python , Machine Learning"}
+{"candidate_id":"C033","city":"Remote","years_exp":2,"raw_skills":["C++","NodeJS"],"resume_text":"Candidate with 2 years of experience. Skills: C++, NodeJS"}
+{"candidate_id":"C034","city":"Lahore","years_exp":1,"raw_skills":["C++","React","FastAPI","Data Analysis","Git"],"resume_text":"Candidate with 1 years of experience. Skills: C++, React, FastAPI, Data Analysis, Git"}
+{"candidate_id":"C035","city":"Sahiwal","years_exp":1,"raw_skills":["Excel"],"resume_text":"Candidate with 1 years of experience. Skills: Excel"}
+{"candidate_id":"C036","city":"Islamabad","years_exp":1,"raw_skills":["python ","Java","Python"],"resume_text":"Candidate with 1 years of experience. Skills: python , Java, Python"}
+{"candidate_id":"C037","city":"Karachi","years_exp":2,"raw_skills":["Java","React","Data Analysis","Git"],"resume_text":"Candidate with 2 years of experience. Skills: Java, React, Data Analysis, Git"}
+{"candidate_id":"C038","city":"Lahore","years_exp":8,"raw_skills":["HTML","Git","Java"],"resume_text":"Candidate with 8 years of experience. Skills: HTML, Git, Java"}
+{"candidate_id":"C039","city":"Lahore","years_exp":12,"raw_skills":["Java","python ","Machine Learning"],"resume_text":"Candidate with 12 years of experience. Skills: Java, python , Machine Learning"}
+{"candidate_id":"C040","city":"Sahiwal","years_exp":0,"raw_skills":["React","Node.js","NodeJS","Data Analysis","Excel"],"resume_text":"Candidate with 0 years of experience. Skills: React, Node.js, NodeJS, Data Analysis, Excel"}
+{"candidate_id":"C041","city":"Sahiwal","years_exp":8,"raw_skills":["Node.js","FastAPI","Python","NodeJS","JavaScript"],"resume_text":"Candidate with 8 years of experience. Skills: Node.js, FastAPI, Python, NodeJS, JavaScript"}
+{"candidate_id":"C042","city":"Karachi","years_exp":0,"raw_skills":["C++","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: C++, JavaScript"}
+{"candidate_id":"C043","city":"Multan","years_exp":1,"raw_skills":["python ","Machine Learning","Python","Git","CSS"],"resume_text":"Candidate with 1 years of experience. Skills: python , Machine Learning, Python, Git, CSS"}
+{"candidate_id":"C044","city":"Lahore","years_exp":5,"raw_skills":["Data Analysis","SQL"],"resume_text":"Candidate with 5 years of experience. Skills: Data Analysis, SQL"}
+{"candidate_id":"C045","city":"Multan","years_exp":8,"raw_skills":["React","FastAPI","python "],"resume_text":"Candidate with 8 years of experience. Skills: React, FastAPI, python "}
+{"candidate_id":"C046","city":"Multan","years_exp":1,"raw_skills":["python ","SQL"],"resume_text":"Candidate with 1 years of experience. Skills: python , SQL"}
+{"candidate_id":"C047","city":"Islamabad","years_exp":3,"raw_skills":["Machine Learning","HTML","Java"],"resume_text":"Candidate with 3 years of experience. Skills: Machine Learning, HTML, Java"}
+{"candidate_id":"C048","city":"Islamabad","years_exp":3,"raw_skills":["FastAPI","JavaScript"],"resume_text":"Candidate with 3 years of experience. Skills: FastAPI, JavaScript"}
+{"candidate_id":"C049","city":"Multan","years_exp":2,"raw_skills":["SQL","Python","React"],"resume_text":"Candidate with 2 years of experience. Skills: SQL, Python, React"}
+{"candidate_id":"C050","city":"Lahore","years_exp":8,"raw_skills":["SQL","NodeJS","HTML","JavaScript","Data Analysis"],"resume_text":"Candidate with 8 years of experience. Skills: SQL, NodeJS, HTML, JavaScript, Data Analysis"}
+{"candidate_id":"C051","city":"Multan","years_exp":3,"raw_skills":["scikit-learn","CSS","SQL","React","HTML"],"resume_text":"Candidate with 3 years of experience. Skills: scikit-learn, CSS, SQL, React, HTML"}
+{"candidate_id":"C052","city":"Remote","years_exp":0,"raw_skills":["Data Analysis","Python","Machine Learning","Excel","HTML"],"resume_text":"Candidate with 0 years of experience. Skills: Data Analysis, Python, Machine Learning, Excel, HTML"}
+{"candidate_id":"C053","city":"Lahore","years_exp":0,"raw_skills":["JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript"}
+{"candidate_id":"C054","city":"Islamabad","years_exp":0,"raw_skills":["JavaScript","HTML","Data Analysis","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, HTML, Data Analysis, CSS"}
+{"candidate_id":"C055","city":"Lahore","years_exp":0,"raw_skills":["HTML","C++"],"resume_text":"Candidate with 0 years of experience. Skills: HTML, C++"}
+{"candidate_id":"C056","city":"Lahore","years_exp":5,"raw_skills":["Excel"],"resume_text":"Candidate with 5 years of experience. Skills: Excel"}
+{"candidate_id":"C057","city":"Remote","years_exp":5,"raw_skills":[],"resume_text":"Candidate with 5 years of experience. Skills: "}
+{"candidate_id":"C058","city":"Lahore","years_exp":2,"raw_skills":["Node.js","Git","HTML","scikit-learn","NodeJS"],"resume_text":"Candidate with 2 years of experience. Skills: Node.js, Git, HTML, scikit-learn, NodeJS"}
+{"candidate_id":"C059","city":"Islamabad","years_exp":2,"raw_skills":["JavaScript"],"resume_text":"Candidate with 2 years of experience. Skills: JavaScript"}
+{"candidate_id":"C060","city":"Islamabad","years_exp":0,"raw_skills":["JavaScript","Excel","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, Excel, SQL"}
+{"candidate_id":"C061","city":"Islamabad","years_exp":3,"raw_skills":["python ","scikit-learn","Java","Machine Learning","Git"],"resume_text":"Candidate with 3 years of experience. Skills: python , scikit-learn, Java, Machine Learning, Git"}
+{"candidate_id":"C062","city":"Karachi","years_exp":5,"raw_skills":["Excel","JavaScript","Git","Java"],"resume_text":"Candidate with 5 years of experience. Skills: Excel, JavaScript, Git, Java"}
+{"candidate_id":"C063","city":"Remote","years_exp":8,"raw_skills":["Python","Node.js","scikit-learn","C++","FastAPI"],"resume_text":"Candidate with 8 years of experience. Skills: Python, Node.js, scikit-learn, C++, FastAPI"}
+{"candidate_id":"C064","city":"Lahore","years_exp":0,"raw_skills":["React","HTML","SQL","FastAPI","scikit-learn"],"resume_text":"Candidate with 0 years of experience. Skills: React, HTML, SQL, FastAPI, scikit-learn"}
+{"candidate_id":"C065","city":"Karachi","years_exp":1,"raw_skills":["React","NodeJS","Excel","Data Analysis","Node.js"],"resume_text":"Candidate with 1 years of experience. Skills: React, NodeJS, Excel, Data Analysis, Node.js"}
+{"candidate_id":"C066","city":"Lahore","years_exp":1,"raw_skills":["NodeJS","FastAPI"],"resume_text":"Candidate with 1 years of experience. Skills: NodeJS, FastAPI"}
+{"candidate_id":"C067","city":"Multan","years_exp":3,"raw_skills":["HTML","scikit-learn","Machine Learning","Data Analysis","NodeJS"],"resume_text":"Candidate with 3 years of experience. Skills: HTML, scikit-learn, Machine Learning, Data Analysis, NodeJS"}
+{"candidate_id":"C068","city":"Islamabad","years_exp":8,"raw_skills":["Python","Java"],"resume_text":"Candidate with 8 years of experience. Skills: Python, Java"}
+{"candidate_id":"C069","city":"Sahiwal","years_exp":0,"raw_skills":["HTML","python "],"resume_text":"Candidate with 0 years of experience. Skills: HTML, python "}
+{"candidate_id":"C070","city":"Multan","years_exp":2,"raw_skills":["Machine Learning","Excel"],"resume_text":"Candidate with 2 years of experience. Skills: Machine Learning, Excel"}
+{"candidate_id":"C071","city":"Remote","years_exp":0,"raw_skills":["NodeJS"],"resume_text":"Candidate with 0 years of experience. Skills: NodeJS"}
+{"candidate_id":"C072","city":"Remote","years_exp":1,"raw_skills":["Data Analysis","NodeJS","Node.js"],"resume_text":"Candidate with 1 years of experience. Skills: Data Analysis, NodeJS, Node.js"}
+{"candidate_id":"C073","city":"Sahiwal","years_exp":1,"raw_skills":["Machine Learning","Java","scikit-learn","JavaScript","HTML"],"resume_text":"Candidate with 1 years of experience. Skills: Machine Learning, Java, scikit-learn, JavaScript, HTML"}
+{"candidate_id":"C074","city":"Remote","years_exp":0,"raw_skills":["CSS","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: CSS, JavaScript"}
+{"candidate_id":"C075","city":"Karachi","years_exp":1,"raw_skills":["Node.js","CSS","NodeJS","HTML","Python"],"resume_text":"Candidate with 1 years of experience. Skills: Node.js, CSS, NodeJS, HTML, Python"}
+{"candidate_id":"C076","city":"Karachi","years_exp":1,"raw_skills":["Machine Learning","Git","React"],"resume_text":"Candidate with 1 years of experience. Skills: Machine Learning, Git, React"}
+{"candidate_id":"C077","city":"Remote","years_exp":2,"raw_skills":["Node.js","SQL","JavaScript"],"resume_text":"Candidate with 2 years of experience. Skills: Node.js, SQL, JavaScript"}
+{"candidate_id":"C078","city":"Karachi","years_exp":0,"raw_skills":["SQL","React","Machine Learning","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: SQL, React, Machine Learning, JavaScript"}
+{"candidate_id":"C079","city":"Sahiwal","years_exp":0,"raw_skills":["python "],"resume_text":"Candidate with 0 years of experience. Skills: python "}
+{"candidate_id":"C080","city":"Remote","years_exp":2,"raw_skills":["SQL","Git","NodeJS","Machine Learning"],"resume_text":"Candidate with 2 years of experience. Skills: SQL, Git, NodeJS, Machine Learning"}
+{"candidate_id":"C081","city":"Lahore","years_exp":3,"raw_skills":["C++","FastAPI","Java","SQL"],"resume_text":"Candidate with 3 years of experience. Skills: C++, FastAPI, Java, SQL"}
+{"candidate_id":"C082","city":"Multan","years_exp":12,"raw_skills":["Java","Excel","Data Analysis","SQL","FastAPI"],"resume_text":"Candidate with 12 years of experience. Skills: Java, Excel, Data Analysis, SQL, FastAPI"}
+{"candidate_id":"C083","city":"Sahiwal","years_exp":0,"raw_skills":["React","Java","Data Analysis"],"resume_text":"Candidate with 0 years of experience. Skills: React, Java, Data Analysis"}
+{"candidate_id":"C084","city":"Multan","years_exp":3,"raw_skills":["Machine Learning","Git","CSS","Excel"],"resume_text":"Candidate with 3 years of experience. Skills: Machine Learning, Git, CSS, Excel"}
+{"candidate_id":"C085","city":"Sahiwal","years_exp":5,"raw_skills":["Git","Node.js","scikit-learn"],"resume_text":"Candidate with 5 years of experience. Skills: Git, Node.js, scikit-learn"}
+{"candidate_id":"C086","city":"Multan","years_exp":3,"raw_skills":["React","HTML"],"resume_text":"Candidate with 3 years of experience. Skills: React, HTML"}
+{"candidate_id":"C087","city":"Islamabad","years_exp":0,"raw_skills":["React","HTML","Data Analysis"],"resume_text":"Candidate with 0 years of experience. Skills: React, HTML, Data Analysis"}
+{"candidate_id":"C088","city":"Lahore","years_exp":8,"raw_skills":["Machine Learning","Data Analysis"],"resume_text":"Candidate with 8 years of experience. Skills: Machine Learning, Data Analysis"}
+{"candidate_id":"C089","city":"Karachi","years_exp":1,"raw_skills":["React"],"resume_text":"Candidate with 1 years of experience. Skills: React"}
+{"candidate_id":"C090","city":"Sahiwal","years_exp":2,"raw_skills":["SQL","Excel","NodeJS","Node.js"],"resume_text":"Candidate with 2 years of experience. Skills: SQL, Excel, NodeJS, Node.js"}
+{"candidate_id":"C091","city":"Multan","years_exp":1,"raw_skills":["Excel"],"resume_text":"Candidate with 1 years of experience. Skills: Excel"}
+{"candidate_id":"C092","city":"Sahiwal","years_exp":0,"raw_skills":["Python","FastAPI","React","Data Analysis","Node.js"],"resume_text":"Candidate with 0 years of experience. Skills: Python, FastAPI, React, Data Analysis, Node.js"}
+{"candidate_id":"C093","city":"Lahore","years_exp":1,"raw_skills":["Excel","React","C++","Java","JavaScript"],"resume_text":"Candidate with 1 years of experience. Skills: Excel, React, C++, Java, JavaScript"}
+{"candidate_id":"C094","city":"Karachi","years_exp":1,"raw_skills":["FastAPI","Node.js","Excel"],"resume_text":"Candidate with 1 years of experience. Skills: FastAPI, Node.js, Excel"}
+{"candidate_id":"C095","city":"Remote","years_exp":0,"raw_skills":["Python","FastAPI","CSS","Git","Machine Learning"],"resume_text":"Candidate with 0 years of experience. Skills: Python, FastAPI, CSS, Git, Machine Learning"}
+{"candidate_id":"C096","city":"Islamabad","years_exp":0,"raw_skills":["Git","Node.js","Python"],"resume_text":"Candidate with 0 years of experience. Skills: Git, Node.js, Python"}
+{"candidate_id":"C097","city":"Sahiwal","years_exp":3,"raw_skills":["Machine Learning","Data Analysis"],"resume_text":"Candidate with 3 years of experience. Skills: Machine Learning, Data Analysis"}
+{"candidate_id":"C098","city":"Sahiwal","years_exp":5,"raw_skills":["Excel","HTML"],"resume_text":"Candidate with 5 years of experience. Skills: Excel, HTML"}
+{"candidate_id":"C099","city":"Islamabad","years_exp":2,"raw_skills":[],"resume_text":"Candidate with 2 years of experience. Skills: "}
+{"candidate_id":"C100","city":"Karachi","years_exp":3,"raw_skills":["SQL","python "],"resume_text":"Candidate with 3 years of experience. Skills: SQL, python "}
+{"candidate_id":"C101","city":"Sahiwal","years_exp":0,"raw_skills":["Python","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: Python, JavaScript"}
+{"candidate_id":"C102","city":"Karachi","years_exp":3,"raw_skills":["NodeJS","Git","scikit-learn","JavaScript"],"resume_text":"Candidate with 3 years of experience. Skills: NodeJS, Git, scikit-learn, JavaScript"}
+{"candidate_id":"C103","city":"Islamabad","years_exp":2,"raw_skills":["Java","Node.js","JavaScript","python "],"resume_text":"Candidate with 2 years of experience. Skills: Java, Node.js, JavaScript, python "}
+{"candidate_id":"C104","city":"Multan","years_exp":0,"raw_skills":["FastAPI","Data Analysis","scikit-learn"],"resume_text":"Candidate with 0 years of experience. Skills: FastAPI, Data Analysis, scikit-learn"}
+{"candidate_id":"C105","city":"Remote","years_exp":1,"raw_skills":["React","Java","scikit-learn","FastAPI"],"resume_text":"Candidate with 1 years of experience. Skills: React, Java, scikit-learn, FastAPI"}
+{"candidate_id":"C106","city":"Islamabad","years_exp":1,"raw_skills":["Java","python ","Node.js","HTML"],"resume_text":"Candidate with 1 years of experience. Skills: Java, python , Node.js, HTML"}
+{"candidate_id":"C107","city":"Sahiwal","years_exp":0,"raw_skills":["Machine Learning"],"resume_text":"Candidate with 0 years of experience. Skills: Machine Learning"}
+{"candidate_id":"C108","city":"Sahiwal","years_exp":8,"raw_skills":["Java","Excel","Node.js","Machine Learning"],"resume_text":"Candidate with 8 years of experience. Skills: Java, Excel, Node.js, Machine Learning"}
+{"candidate_id":"C109","city":"Islamabad","years_exp":12,"raw_skills":["Excel","Node.js","scikit-learn","HTML"],"resume_text":"Candidate with 12 years of experience. Skills: Excel, Node.js, scikit-learn, HTML"}
+{"candidate_id":"C110","city":"Islamabad","years_exp":3,"raw_skills":["C++","Git","NodeJS","Excel"],"resume_text":"Candidate with 3 years of experience. Skills: C++, Git, NodeJS, Excel"}
+{"candidate_id":"C111","city":"Sahiwal","years_exp":0,"raw_skills":["React","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: React, SQL"}
+{"candidate_id":"C112","city":"Sahiwal","years_exp":1,"raw_skills":["Git","FastAPI"],"resume_text":"Candidate with 1 years of experience. Skills: Git, FastAPI"}
+{"candidate_id":"C113","city":"Islamabad","years_exp":0,"raw_skills":["Node.js","C++","Java","Data Analysis","FastAPI"],"resume_text":"Candidate with 0 years of experience. Skills: Node.js, C++, Java, Data Analysis, FastAPI"}
+{"candidate_id":"C114","city":"Sahiwal","years_exp":0,"raw_skills":["HTML","Python","Data Analysis","Java","python "],"resume_text":"Candidate with 0 years of experience. Skills: HTML, Python, Data Analysis, Java, python "}
+{"candidate_id":"C115","city":"Sahiwal","years_exp":3,"raw_skills":["React","C++","Machine Learning"],"resume_text":"Candidate with 3 years of experience. Skills: React, C++, Machine Learning"}
+{"candidate_id":"C116","city":"Islamabad","years_exp":3,"raw_skills":["SQL","CSS","Java","NodeJS"],"resume_text":"Candidate with 3 years of experience. Skills: SQL, CSS, Java, NodeJS"}
+{"candidate_id":"C117","city":"Remote","years_exp":1,"raw_skills":["scikit-learn","C++","HTML","Git"],"resume_text":"Candidate with 1 years of experience. Skills: scikit-learn, C++, HTML, Git"}
+{"candidate_id":"C118","city":"Karachi","years_exp":1,"raw_skills":["scikit-learn","Git","JavaScript"],"resume_text":"Candidate with 1 years of experience. Skills: scikit-learn, Git, JavaScript"}
+{"candidate_id":"C119","city":"Remote","years_exp":1,"raw_skills":["NodeJS"],"resume_text":"Candidate with 1 years of experience. Skills: NodeJS"}
+{"candidate_id":"C120","city":"Islamabad","years_exp":3,"raw_skills":["Node.js","NodeJS","Java"],"resume_text":"Candidate with 3 years of experience. Skills: Node.js, NodeJS, Java"}
+{"candidate_id":"C121","city":"Karachi","years_exp":0,"raw_skills":["Data Analysis","CSS","python ","Excel"],"resume_text":"Candidate with 0 years of experience. Skills: Data Analysis, CSS, python , Excel"}
+{"candidate_id":"C122","city":"Islamabad","years_exp":2,"raw_skills":["CSS","Python","scikit-learn"],"resume_text":"Candidate with 2 years of experience. Skills: CSS, Python, scikit-learn"}
+{"candidate_id":"C123","city":"Islamabad","years_exp":0,"raw_skills":[],"resume_text":"Candidate with 0 years of experience. Skills: "}
+{"candidate_id":"C124","city":"Islamabad","years_exp":0,"raw_skills":["JavaScript","C++","python ","Excel"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, C++, python , Excel"}
+{"candidate_id":"C125","city":"Islamabad","years_exp":12,"raw_skills":["Git","Machine Learning","SQL"],"resume_text":"Candidate with 12 years of experience. Skills: Git, Machine Learning, SQL"}
+{"candidate_id":"C126","city":"Multan","years_exp":1,"raw_skills":["C++","Java","Excel","python ","NodeJS"],"resume_text":"Candidate with 1 years of experience. Skills: C++, Java, Excel, python , NodeJS"}
+{"candidate_id":"C127","city":"Islamabad","years_exp":2,"raw_skills":["python ","JavaScript","SQL","FastAPI"],"resume_text":"Candidate with 2 years of experience. Skills: python , JavaScript, SQL, FastAPI"}
+{"candidate_id":"C128","city":"Sahiwal","years_exp":0,"raw_skills":["React"],"resume_text":"Candidate with 0 years of experience. Skills: React"}
+{"candidate_id":"C129","city":"Multan","years_exp":0,"raw_skills":["React","FastAPI","Data Analysis","Git"],"resume_text":"Candidate with 0 years of experience. Skills: React, FastAPI, Data Analysis, Git"}
+{"candidate_id":"C130","city":"Karachi","years_exp":8,"raw_skills":["CSS","python ","Data Analysis","scikit-learn","C++"],"resume_text":"Candidate with 8 years of experience. Skills: CSS, python , Data Analysis, scikit-learn, C++"}
+{"candidate_id":"C131","city":"Lahore","years_exp":0,"raw_skills":["HTML","SQL","C++","Java"],"resume_text":"Candidate with 0 years of experience. Skills: HTML, SQL, C++, Java"}
+{"candidate_id":"C132","city":"Sahiwal","years_exp":3,"raw_skills":["Excel","Git"],"resume_text":"Candidate with 3 years of experience. Skills: Excel, Git"}
+{"candidate_id":"C133","city":"Remote","years_exp":3,"raw_skills":["React","CSS"],"resume_text":"Candidate with 3 years of experience. Skills: React, CSS"}
+{"candidate_id":"C134","city":"Multan","years_exp":5,"raw_skills":["SQL","React","Git","JavaScript","FastAPI"],"resume_text":"Candidate with 5 years of experience. Skills: SQL, React, Git, JavaScript, FastAPI"}
+{"candidate_id":"C135","city":"Karachi","years_exp":0,"raw_skills":["NodeJS","Excel","python ","HTML"],"resume_text":"Candidate with 0 years of experience. Skills: NodeJS, Excel, python , HTML"}
+{"candidate_id":"C136","city":"Remote","years_exp":1,"raw_skills":["JavaScript","SQL","Python","C++","FastAPI"],"resume_text":"Candidate with 1 years of experience. Skills: JavaScript, SQL, Python, C++, FastAPI"}
+{"candidate_id":"C137","city":"Remote","years_exp":3,"raw_skills":["CSS","Git","python ","React"],"resume_text":"Candidate with 3 years of experience. Skills: CSS, Git, python , React"}
+{"candidate_id":"C138","city":"Lahore","years_exp":0,"raw_skills":["HTML","C++","React"],"resume_text":"Candidate with 0 years of experience. Skills: HTML, C++, React"}
+{"candidate_id":"C139","city":"Multan","years_exp":12,"raw_skills":["Machine Learning","HTML","Python","python ","Java"],"resume_text":"Candidate with 12 years of experience. Skills: Machine Learning, HTML, Python, python , Java"}
+{"candidate_id":"C140","city":"Karachi","years_exp":0,"raw_skills":["Python","HTML","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: Python, HTML, CSS"}
+{"candidate_id":"C141","city":"Sahiwal","years_exp":12,"raw_skills":["Git","HTML","SQL"],"resume_text":"Candidate with 12 years of experience. Skills: Git, HTML, SQL"}
+{"candidate_id":"C142","city":"Islamabad","years_exp":1,"raw_skills":["C++","SQL","React","Node.js"],"resume_text":"Candidate with 1 years of experience. Skills: C++, SQL, React, Node.js"}
+{"candidate_id":"C143","city":"Remote","years_exp":1,"raw_skills":["Node.js","Machine Learning","NodeJS","scikit-learn"],"resume_text":"Candidate with 1 years of experience. Skills: Node.js, Machine Learning, NodeJS, scikit-learn"}
+{"candidate_id":"C144","city":"Sahiwal","years_exp":1,"raw_skills":["python ","Git","Data Analysis","Node.js","JavaScript"],"resume_text":"Candidate with 1 years of experience. Skills: python , Git, Data Analysis, Node.js, JavaScript"}
+{"candidate_id":"C145","city":"Multan","years_exp":2,"raw_skills":["Python","Git","NodeJS","Data Analysis","Java"],"resume_text":"Candidate with 2 years of experience. Skills: Python, Git, NodeJS, Data Analysis, Java"}
+{"candidate_id":"C146","city":"Islamabad","years_exp":2,"raw_skills":["Git","python ","Java","JavaScript"],"resume_text":"Candidate with 2 years of experience. Skills: Git, python , Java, JavaScript"}
+{"candidate_id":"C147","city":"Multan","years_exp":12,"raw_skills":["C++","Java","Python"],"resume_text":"Candidate with 12 years of experience. Skills: C++, Java, Python"}
+{"candidate_id":"C148","city":"Lahore","years_exp":2,"raw_skills":["Node.js","CSS","HTML","Python"],"resume_text":"Candidate with 2 years of experience. Skills: Node.js, CSS, HTML, Python"}
+{"candidate_id":"C149","city":"Remote","years_exp":8,"raw_skills":["Java","Git"],"resume_text":"Candidate with 8 years of experience. Skills: Java, Git"}
+{"candidate_id":"C150","city":"Sahiwal","years_exp":0,"raw_skills":["C++","CSS","HTML","scikit-learn"],"resume_text":"Candidate with 0 years of experience. Skills: C++, CSS, HTML, scikit-learn"}
+{"candidate_id":"C151","city":"Multan","years_exp":0,"raw_skills":["React","Git","HTML","SQL","NodeJS"],"resume_text":"Candidate with 0 years of experience. Skills: React, Git, HTML, SQL, NodeJS"}
+{"candidate_id":"C152","city":"Sahiwal","years_exp":5,"raw_skills":["JavaScript","SQL","Data Analysis"],"resume_text":"Candidate with 5 years of experience. Skills: JavaScript, SQL, Data Analysis"}
+{"candidate_id":"C153","city":"Islamabad","years_exp":5,"raw_skills":["Data Analysis","HTML"],"resume_text":"Candidate with 5 years of experience. Skills: Data Analysis, HTML"}
+{"candidate_id":"C154","city":"Islamabad","years_exp":1,"raw_skills":["C++","JavaScript","React","HTML"],"resume_text":"Candidate with 1 years of experience. Skills: C++, JavaScript, React, HTML"}
+{"candidate_id":"C155","city":"Karachi","years_exp":1,"raw_skills":["FastAPI","Git","C++"],"resume_text":"Candidate with 1 years of experience. Skills: FastAPI, Git, C++"}
+{"candidate_id":"C156","city":"Islamabad","years_exp":1,"raw_skills":["React","FastAPI","Java","Excel","C++"],"resume_text":"Candidate with 1 years of experience. Skills: React, FastAPI, Java, Excel, C++"}
+{"candidate_id":"C157","city":"Karachi","years_exp":5,"raw_skills":["FastAPI","Data Analysis","Machine Learning","C++"],"resume_text":"Candidate with 5 years of experience. Skills: FastAPI, Data Analysis, Machine Learning, C++"}
+{"candidate_id":"C158","city":"Islamabad","years_exp":12,"raw_skills":["python ","JavaScript","HTML"],"resume_text":"Candidate with 12 years of experience. Skills: python , JavaScript, HTML"}
+{"candidate_id":"C159","city":"Sahiwal","years_exp":3,"raw_skills":["Git","Java","HTML","React","Python"],"resume_text":"Candidate with 3 years of experience. Skills: Git, Java, HTML, React, Python"}
+{"candidate_id":"C160","city":"Remote","years_exp":1,"raw_skills":["JavaScript","SQL","React","FastAPI","Data Analysis"],"resume_text":"Candidate with 1 years of experience. Skills: JavaScript, SQL, React, FastAPI, Data Analysis"}
+{"candidate_id":"C161","city":"Multan","years_exp":3,"raw_skills":["SQL","Machine Learning","Excel"],"resume_text":"Candidate with 3 years of experience. Skills: SQL, Machine Learning, Excel"}
+{"candidate_id":"C162","city":"Multan","years_exp":2,"raw_skills":["Machine Learning","C++","Excel"],"resume_text":"Candidate with 2 years of experience. Skills: Machine Learning, C++, Excel"}
+{"candidate_id":"C163","city":"Remote","years_exp":12,"raw_skills":["CSS"],"resume_text":"Candidate with 12 years of experience. Skills: CSS"}
+{"candidate_id":"C164","city":"Remote","years_exp":3,"raw_skills":["Java"],"resume_text":"Candidate with 3 years of experience. Skills: Java"}
+{"candidate_id":"C165","city":"Lahore","years_exp":0,"raw_skills":["Git","Node.js","scikit-learn","JavaScript","Python"],"resume_text":"Candidate with 0 years of experience. Skills: Git, Node.js, scikit-learn, JavaScript, Python"}
+{"candidate_id":"C166","city":"Multan","years_exp":0,"raw_skills":["scikit-learn","Excel"],"resume_text":"Candidate with 0 years of experience. Skills: scikit-learn, Excel"}
+{"candidate_id":"C167","city":"Sahiwal","years_exp":0,"raw_skills":["Node.js","Data Analysis","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: Node.js, Data Analysis, SQL"}
+{"candidate_id":"C168","city":"Sahiwal","years_exp":0,"raw_skills":["React","C++","Git","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: React, C++, Git, CSS"}
+{"candidate_id":"C169","city":"Sahiwal","years_exp":8,"raw_skills":["Git","HTML","Machine Learning","Python"],"resume_text":"Candidate with 8 years of experience. Skills: Git, HTML, Machine Learning, Python"}
+{"candidate_id":"C170","city":"Sahiwal","years_exp":0,"raw_skills":["Node.js","SQL","React","Data Analysis","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: Node.js, SQL, React, Data Analysis, CSS"}
+{"candidate_id":"C171","city":"Lahore","years_exp":5,"raw_skills":["Git","CSS","Java","NodeJS"],"resume_text":"Candidate with 5 years of experience. Skills: Git, CSS, Java, NodeJS"}
+{"candidate_id":"C172","city":"Islamabad","years_exp":12,"raw_skills":["scikit-learn","CSS"],"resume_text":"Candidate with 12 years of experience. Skills: scikit-learn, CSS"}
+{"candidate_id":"C173","city":"Sahiwal","years_exp":5,"raw_skills":[],"resume_text":"Candidate with 5 years of experience. Skills: "}
+{"candidate_id":"C174","city":"Islamabad","years_exp":5,"raw_skills":["python ","C++"],"resume_text":"Candidate with 5 years of experience. Skills: python , C++"}
+{"candidate_id":"C175","city":"Islamabad","years_exp":0,"raw_skills":["React","scikit-learn","Java","Machine Learning"],"resume_text":"Candidate with 0 years of experience. Skills: React, scikit-learn, Java, Machine Learning"}
+{"candidate_id":"C176","city":"Islamabad","years_exp":2,"raw_skills":["JavaScript","Java","Git","Machine Learning"],"resume_text":"Candidate with 2 years of experience. Skills: JavaScript, Java, Git, Machine Learning"}
+{"candidate_id":"C177","city":"Islamabad","years_exp":0,"raw_skills":["python ","scikit-learn","C++","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: python , scikit-learn, C++, SQL"}
+{"candidate_id":"C178","city":"Multan","years_exp":0,"raw_skills":["Excel","Node.js"],"resume_text":"Candidate with 0 years of experience. Skills: Excel, Node.js"}
+{"candidate_id":"C179","city":"Sahiwal","years_exp":8,"raw_skills":["scikit-learn","HTML","Excel","SQL","JavaScript"],"resume_text":"Candidate with 8 years of experience. Skills: scikit-learn, HTML, Excel, SQL, JavaScript"}
+{"candidate_id":"C180","city":"Karachi","years_exp":12,"raw_skills":["CSS","Machine Learning","FastAPI","python ","React"],"resume_text":"Candidate with 12 years of experience. Skills: CSS, Machine Learning, FastAPI, python , React"}
+{"candidate_id":"C181","city":"Lahore","years_exp":2,"raw_skills":["React","FastAPI","Excel","C++"],"resume_text":"Candidate with 2 years of experience. Skills: React, FastAPI, Excel, C++"}
+{"candidate_id":"C182","city":"Remote","years_exp":1,"raw_skills":["Python","HTML","C++","python "],"resume_text":"Candidate with 1 years of experience. Skills: Python, HTML, C++, python "}
+{"candidate_id":"C183","city":"Lahore","years_exp":8,"raw_skills":["HTML","FastAPI","Excel","Machine Learning"],"resume_text":"Candidate with 8 years of experience. Skills: HTML, FastAPI, Excel, Machine Learning"}
+{"candidate_id":"C184","city":"Multan","years_exp":1,"raw_skills":["C++","Python","CSS","HTML"],"resume_text":"Candidate with 1 years of experience. Skills: C++, Python, CSS, HTML"}
+{"candidate_id":"C185","city":"Islamabad","years_exp":8,"raw_skills":["SQL","Git"],"resume_text":"Candidate with 8 years of experience. Skills: SQL, Git"}
+{"candidate_id":"C186","city":"Sahiwal","years_exp":1,"raw_skills":["Java","JavaScript","Python","Git"],"resume_text":"Candidate with 1 years of experience. Skills: Java, JavaScript, Python, Git"}
+{"candidate_id":"C187","city":"Karachi","years_exp":8,"raw_skills":["React"],"resume_text":"Candidate with 8 years of experience. Skills: React"}
+{"candidate_id":"C188","city":"Karachi","years_exp":3,"raw_skills":["scikit-learn","Excel","CSS"],"resume_text":"Candidate with 3 years of experience. Skills: scikit-learn, Excel, CSS"}
+{"candidate_id":"C189","city":"Islamabad","years_exp":0,"raw_skills":["Java","C++","CSS","NodeJS","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: Java, C++, CSS, NodeJS, JavaScript"}
+{"candidate_id":"C190","city":"Lahore","years_exp":5,"raw_skills":["Git","React"],"resume_text":"Candidate with 5 years of experience. Skills: Git, React"}
+{"candidate_id":"C191","city":"Lahore","years_exp":0,"raw_skills":["scikit-learn","Data Analysis","Python","NodeJS","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: scikit-learn, Data Analysis, Python, NodeJS, JavaScript"}
+{"candidate_id":"C192","city":"Lahore","years_exp":2,"raw_skills":["Git","SQL","Machine Learning","Java","Data Analysis"],"resume_text":"Candidate with 2 years of experience. Skills: Git, SQL, Machine Learning, Java, Data Analysis"}
+{"candidate_id":"C193","city":"Karachi","years_exp":0,"raw_skills":["Machine Learning"],"resume_text":"Candidate with 0 years of experience. Skills: Machine Learning"}
+{"candidate_id":"C194","city":"Multan","years_exp":2,"raw_skills":["NodeJS","SQL","Excel","FastAPI"],"resume_text":"Candidate with 2 years of experience. Skills: NodeJS, SQL, Excel, FastAPI"}
+{"candidate_id":"C195","city":"Multan","years_exp":5,"raw_skills":["React","Machine Learning"],"resume_text":"Candidate with 5 years of experience. Skills: React, Machine Learning"}
+{"candidate_id":"C196","city":"Karachi","years_exp":5,"raw_skills":[],"resume_text":"Candidate with 5 years of experience. Skills: "}
+{"candidate_id":"C197","city":"Islamabad","years_exp":0,"raw_skills":["HTML","Node.js","python ","Machine Learning","Python"],"resume_text":"Candidate with 0 years of experience. Skills: HTML, Node.js, python , Machine Learning, Python"}
+{"candidate_id":"C198","city":"Karachi","years_exp":0,"raw_skills":["React","Machine Learning","Python","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: React, Machine Learning, Python, SQL"}
+{"candidate_id":"C199","city":"Islamabad","years_exp":1,"raw_skills":["Data Analysis","Java","scikit-learn","python "],"resume_text":"Candidate with 1 years of experience. Skills: Data Analysis, Java, scikit-learn, python "}
+{"candidate_id":"C200","city":"Multan","years_exp":0,"raw_skills":["Java","Git","HTML"],"resume_text":"Candidate with 0 years of experience. Skills: Java, Git, HTML"}
+{"candidate_id":"C201","city":"Remote","years_exp":5,"raw_skills":[],"resume_text":"Candidate with 5 years of experience. Skills: "}
+{"candidate_id":"C202","city":"Sahiwal","years_exp":12,"raw_skills":["Git","Python","C++"],"resume_text":"Candidate with 12 years of experience. Skills: Git, Python, C++"}
+{"candidate_id":"C203","city":"Lahore","years_exp":8,"raw_skills":["Java","C++","scikit-learn"],"resume_text":"Candidate with 8 years of experience. Skills: Java, C++, scikit-learn"}
+{"candidate_id":"C204","city":"Multan","years_exp":2,"raw_skills":["Machine Learning","JavaScript","python ","SQL","C++"],"resume_text":"Candidate with 2 years of experience. Skills: Machine Learning, JavaScript, python , SQL, C++"}
+{"candidate_id":"C205","city":"Sahiwal","years_exp":2,"raw_skills":["Machine Learning","FastAPI","CSS"],"resume_text":"Candidate with 2 years of experience. Skills: Machine Learning, FastAPI, CSS"}
+{"candidate_id":"C206","city":"Remote","years_exp":3,"raw_skills":["Excel","Java","FastAPI"],"resume_text":"Candidate with 3 years of experience. Skills: Excel, Java, FastAPI"}
+{"candidate_id":"C207","city":"Sahiwal","years_exp":1,"raw_skills":["NodeJS","Excel","React","Java"],"resume_text":"Candidate with 1 years of experience. Skills: NodeJS, Excel, React, Java"}
+{"candidate_id":"C208","city":"Islamabad","years_exp":1,"raw_skills":["Java","Machine Learning","NodeJS"],"resume_text":"Candidate with 1 years of experience. Skills: Java, Machine Learning, NodeJS"}
+{"candidate_id":"C209","city":"Lahore","years_exp":0,"raw_skills":["JavaScript","C++","python "],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, C++, python "}
+{"candidate_id":"C210","city":"Islamabad","years_exp":3,"raw_skills":["Java"],"resume_text":"Candidate with 3 years of experience. Skills: Java"}
+{"candidate_id":"C211","city":"Remote","years_exp":1,"raw_skills":["python ","Machine Learning","C++","Data Analysis"],"resume_text":"Candidate with 1 years of experience. Skills: python , Machine Learning, C++, Data Analysis"}
+{"candidate_id":"C212","city":"Multan","years_exp":1,"raw_skills":["Excel","python ","JavaScript","CSS","Git"],"resume_text":"Candidate with 1 years of experience. Skills: Excel, python , JavaScript, CSS, Git"}
+{"candidate_id":"C213","city":"Islamabad","years_exp":5,"raw_skills":["JavaScript","C++","Java"],"resume_text":"Candidate with 5 years of experience. Skills: JavaScript, C++, Java"}
+{"candidate_id":"C214","city":"Sahiwal","years_exp":2,"raw_skills":["scikit-learn","Java","FastAPI","JavaScript"],"resume_text":"Candidate with 2 years of experience. Skills: scikit-learn, Java, FastAPI, JavaScript"}
+{"candidate_id":"C215","city":"Islamabad","years_exp":0,"raw_skills":["Python","HTML","Data Analysis","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: Python, HTML, Data Analysis, SQL"}
+{"candidate_id":"C216","city":"Sahiwal","years_exp":2,"raw_skills":["scikit-learn","Python","SQL","Excel","Git"],"resume_text":"Candidate with 2 years of experience. Skills: scikit-learn, Python, SQL, Excel, Git"}
+{"candidate_id":"C217","city":"Multan","years_exp":0,"raw_skills":["Python"],"resume_text":"Candidate with 0 years of experience. Skills: Python"}
+{"candidate_id":"C218","city":"Islamabad","years_exp":1,"raw_skills":["Excel","Git"],"resume_text":"Candidate with 1 years of experience. Skills: Excel, Git"}
+{"candidate_id":"C219","city":"Karachi","years_exp":8,"raw_skills":["Machine Learning","SQL"],"resume_text":"Candidate with 8 years of experience. Skills: Machine Learning, SQL"}
+{"candidate_id":"C220","city":"Remote","years_exp":0,"raw_skills":["python ","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: python , SQL"}
+{"candidate_id":"C221","city":"Multan","years_exp":0,"raw_skills":["Git","Excel","JavaScript"],"resume_text":"Candidate with 0 years of experience. Skills: Git, Excel, JavaScript"}
+{"candidate_id":"C222","city":"Remote","years_exp":0,"raw_skills":["Excel"],"resume_text":"Candidate with 0 years of experience. Skills: Excel"}
+{"candidate_id":"C223","city":"Multan","years_exp":1,"raw_skills":["C++","CSS","Python","Java"],"resume_text":"Candidate with 1 years of experience. Skills: C++, CSS, Python, Java"}
+{"candidate_id":"C224","city":"Karachi","years_exp":1,"raw_skills":["NodeJS"],"resume_text":"Candidate with 1 years of experience. Skills: NodeJS"}
+{"candidate_id":"C225","city":"Remote","years_exp":0,"raw_skills":["HTML","CSS","Node.js","python "],"resume_text":"Candidate with 0 years of experience. Skills: HTML, CSS, Node.js, python "}
+{"candidate_id":"C226","city":"Multan","years_exp":3,"raw_skills":["JavaScript","FastAPI","HTML"],"resume_text":"Candidate with 3 years of experience. Skills: JavaScript, FastAPI, HTML"}
+{"candidate_id":"C227","city":"Lahore","years_exp":5,"raw_skills":["scikit-learn","SQL","NodeJS"],"resume_text":"Candidate with 5 years of experience. Skills: scikit-learn, SQL, NodeJS"}
+{"candidate_id":"C228","city":"Sahiwal","years_exp":1,"raw_skills":["Git","SQL","Excel"],"resume_text":"Candidate with 1 years of experience. Skills: Git, SQL, Excel"}
+{"candidate_id":"C229","city":"Islamabad","years_exp":1,"raw_skills":["Excel","CSS","python "],"resume_text":"Candidate with 1 years of experience. Skills: Excel, CSS, python "}
+{"candidate_id":"C230","city":"Lahore","years_exp":0,"raw_skills":["Git","scikit-learn"],"resume_text":"Candidate with 0 years of experience. Skills: Git, scikit-learn"}
+{"candidate_id":"C231","city":"Islamabad","years_exp":1,"raw_skills":["FastAPI","SQL"],"resume_text":"Candidate with 1 years of experience. Skills: FastAPI, SQL"}
+{"candidate_id":"C232","city":"Remote","years_exp":0,"raw_skills":["React","Machine Learning","FastAPI","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: React, Machine Learning, FastAPI, SQL"}
+{"candidate_id":"C233","city":"Islamabad","years_exp":0,"raw_skills":["Data Analysis"],"resume_text":"Candidate with 0 years of experience. Skills: Data Analysis"}
+{"candidate_id":"C234","city":"Karachi","years_exp":0,"raw_skills":["JavaScript","React","python "],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, React, python "}
+{"candidate_id":"C235","city":"Remote","years_exp":0,"raw_skills":["JavaScript","SQL"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, SQL"}
+{"candidate_id":"C236","city":"Islamabad","years_exp":12,"raw_skills":["Git","Machine Learning","Excel"],"resume_text":"Candidate with 12 years of experience. Skills: Git, Machine Learning, Excel"}
+{"candidate_id":"C237","city":"Islamabad","years_exp":1,"raw_skills":["SQL","C++"],"resume_text":"Candidate with 1 years of experience. Skills: SQL, C++"}
+{"candidate_id":"C238","city":"Sahiwal","years_exp":1,"raw_skills":["python ","scikit-learn","HTML","Data Analysis"],"resume_text":"Candidate with 1 years of experience. Skills: python , scikit-learn, HTML, Data Analysis"}
+{"candidate_id":"C239","city":"Islamabad","years_exp":1,"raw_skills":[],"resume_text":"Candidate with 1 years of experience. Skills: "}
+{"candidate_id":"C240","city":"Multan","years_exp":2,"raw_skills":["SQL"],"resume_text":"Candidate with 2 years of experience. Skills: SQL"}
+{"candidate_id":"C241","city":"Remote","years_exp":5,"raw_skills":["python ","Git","C++"],"resume_text":"Candidate with 5 years of experience. Skills: python , Git, C++"}
+{"candidate_id":"C242","city":"Sahiwal","years_exp":12,"raw_skills":["C++","JavaScript"],"resume_text":"Candidate with 12 years of experience. Skills: C++, JavaScript"}
+{"candidate_id":"C243","city":"Lahore","years_exp":12,"raw_skills":["Machine Learning"],"resume_text":"Candidate with 12 years of experience. Skills: Machine Learning"}
+{"candidate_id":"C244","city":"Sahiwal","years_exp":3,"raw_skills":["Node.js","python ","Java"],"resume_text":"Candidate with 3 years of experience. Skills: Node.js, python , Java"}
+{"candidate_id":"C245","city":"Sahiwal","years_exp":8,"raw_skills":["Node.js","scikit-learn","Data Analysis"],"resume_text":"Candidate with 8 years of experience. Skills: Node.js, scikit-learn, Data Analysis"}
+{"candidate_id":"C246","city":"Islamabad","years_exp":2,"raw_skills":["Machine Learning","python ","FastAPI"],"resume_text":"Candidate with 2 years of experience. Skills: Machine Learning, python , FastAPI"}
+{"candidate_id":"C247","city":"Sahiwal","years_exp":2,"raw_skills":["Java"],"resume_text":"Candidate with 2 years of experience. Skills: Java"}
+{"candidate_id":"C248","city":"Remote","years_exp":0,"raw_skills":["JavaScript","Machine Learning"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, Machine Learning"}
+{"candidate_id":"C249","city":"Remote","years_exp":1,"raw_skills":["scikit-learn"],"resume_text":"Candidate with 1 years of experience. Skills: scikit-learn"}
+{"candidate_id":"C250","city":"Islamabad","years_exp":8,"raw_skills":["FastAPI","JavaScript","CSS","scikit-learn"],"resume_text":"Candidate with 8 years of experience. Skills: FastAPI, JavaScript, CSS, scikit-learn"}
+{"candidate_id":"C251","city":"Remote","years_exp":3,"raw_skills":["Machine Learning","JavaScript","Data Analysis"],"resume_text":"Candidate with 3 years of experience. Skills: Machine Learning, JavaScript, Data Analysis"}
+{"candidate_id":"C252","city":"Lahore","years_exp":2,"raw_skills":["Data Analysis","SQL","Machine Learning","Git","NodeJS"],"resume_text":"Candidate with 2 years of experience. Skills: Data Analysis, SQL, Machine Learning, Git, NodeJS"}
+{"candidate_id":"C253","city":"Sahiwal","years_exp":8,"raw_skills":["Node.js","NodeJS","Data Analysis"],"resume_text":"Candidate with 8 years of experience. Skills: Node.js, NodeJS, Data Analysis"}
+{"candidate_id":"C254","city":"Lahore","years_exp":0,"raw_skills":["JavaScript","Data Analysis"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, Data Analysis"}
+{"candidate_id":"C255","city":"Multan","years_exp":1,"raw_skills":["Data Analysis","python ","Machine Learning"],"resume_text":"Candidate with 1 years of experience. Skills: Data Analysis, python , Machine Learning"}
+{"candidate_id":"C256","city":"Karachi","years_exp":0,"raw_skills":["FastAPI"],"resume_text":"Candidate with 0 years of experience. Skills: FastAPI"}
+{"candidate_id":"C257","city":"Remote","years_exp":1,"raw_skills":["Node.js","Git","Python","NodeJS"],"resume_text":"Candidate with 1 years of experience. Skills: Node.js, Git, Python, NodeJS"}
+{"candidate_id":"C258","city":"Sahiwal","years_exp":3,"raw_skills":["Git","CSS"],"resume_text":"Candidate with 3 years of experience. Skills: Git, CSS"}
+{"candidate_id":"C259","city":"Sahiwal","years_exp":12,"raw_skills":["React","CSS"],"resume_text":"Candidate with 12 years of experience. Skills: React, CSS"}
+{"candidate_id":"C260","city":"Islamabad","years_exp":1,"raw_skills":["NodeJS","scikit-learn","Machine Learning","CSS","React"],"resume_text":"Candidate with 1 years of experience. Skills: NodeJS, scikit-learn, Machine Learning, CSS, React"}
+{"candidate_id":"C261","city":"Multan","years_exp":0,"raw_skills":["Data Analysis","Excel","SQL","C++"],"resume_text":"Candidate with 0 years of experience. Skills: Data Analysis, Excel, SQL, C++"}
+{"candidate_id":"C262","city":"Sahiwal","years_exp":0,"raw_skills":["HTML"],"resume_text":"Candidate with 0 years of experience. Skills: HTML"}
+{"candidate_id":"C263","city":"Sahiwal","years_exp":0,"raw_skills":["Java","Data Analysis","JavaScript","python ","FastAPI"],"resume_text":"Candidate with 0 years of experience. Skills: Java, Data Analysis, JavaScript, python , FastAPI"}
+{"candidate_id":"C264","city":"Lahore","years_exp":8,"raw_skills":["JavaScript","Excel","python ","Java","React"],"resume_text":"Candidate with 8 years of experience. Skills: JavaScript, Excel, python , Java, React"}
+{"candidate_id":"C265","city":"Lahore","years_exp":1,"raw_skills":["FastAPI","scikit-learn","Java"],"resume_text":"Candidate with 1 years of experience. Skills: FastAPI, scikit-learn, Java"}
+{"candidate_id":"C266","city":"Remote","years_exp":0,"raw_skills":["Python","Machine Learning","Git"],"resume_text":"Candidate with 0 years of experience. Skills: Python, Machine Learning, Git"}
+{"candidate_id":"C267","city":"Sahiwal","years_exp":8,"raw_skills":["JavaScript","Data Analysis","Python","C++"],"resume_text":"Candidate with 8 years of experience. Skills: JavaScript, Data Analysis, Python, C++"}
+{"candidate_id":"C268","city":"Lahore","years_exp":0,"raw_skills":["JavaScript","C++","React","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: JavaScript, C++, React, CSS"}
+{"candidate_id":"C269","city":"Karachi","years_exp":0,"raw_skills":[],"resume_text":"Candidate with 0 years of experience. Skills: "}
+{"candidate_id":"C270","city":"Karachi","years_exp":5,"raw_skills":["Data Analysis","Excel","python "],"resume_text":"Candidate with 5 years of experience. Skills: Data Analysis, Excel, python "}
+{"candidate_id":"C271","city":"Multan","years_exp":1,"raw_skills":["python ","React"],"resume_text":"Candidate with 1 years of experience. Skills: python , React"}
+{"candidate_id":"C272","city":"Remote","years_exp":2,"raw_skills":["Java","C++","CSS"],"resume_text":"Candidate with 2 years of experience. Skills: Java, C++, CSS"}
+{"candidate_id":"C273","city":"Multan","years_exp":1,"raw_skills":["React","JavaScript","C++"],"resume_text":"Candidate with 1 years of experience. Skills: React, JavaScript, C++"}
+{"candidate_id":"C274","city":"Multan","years_exp":3,"raw_skills":["Excel","Node.js","Machine Learning"],"resume_text":"Candidate with 3 years of experience. Skills: Excel, Node.js, Machine Learning"}
+{"candidate_id":"C275","city":"Sahiwal","years_exp":0,"raw_skills":["SQL","Python","NodeJS","Excel","React"],"resume_text":"Candidate with 0 years of experience. Skills: SQL, Python, NodeJS, Excel, React"}
+{"candidate_id":"C276","city":"Remote","years_exp":1,"raw_skills":["HTML","Python","Node.js","FastAPI","python "],"resume_text":"Candidate with 1 years of experience. Skills: HTML, Python, Node.js, FastAPI, python "}
+{"candidate_id":"C277","city":"Islamabad","years_exp":1,"raw_skills":["Java","Machine Learning","SQL","Python"],"resume_text":"Candidate with 1 years of experience. Skills: Java, Machine Learning, SQL, Python"}
+{"candidate_id":"C278","city":"Karachi","years_exp":2,"raw_skills":["Node.js","Git","scikit-learn","React"],"resume_text":"Candidate with 2 years of experience. Skills: Node.js, Git, scikit-learn, React"}
+{"candidate_id":"C279","city":"Karachi","years_exp":0,"raw_skills":["Git"],"resume_text":"Candidate with 0 years of experience. Skills: Git"}
+{"candidate_id":"C280","city":"Lahore","years_exp":0,"raw_skills":[],"resume_text":"Candidate with 0 years of experience. Skills: "}
+{"candidate_id":"C281","city":"Multan","years_exp":12,"raw_skills":["CSS","FastAPI"],"resume_text":"Candidate with 12 years of experience. Skills: CSS, FastAPI"}
+{"candidate_id":"C282","city":"Lahore","years_exp":1,"raw_skills":["python ","NodeJS","JavaScript"],"resume_text":"Candidate with 1 years of experience. Skills: python , NodeJS, JavaScript"}
+{"candidate_id":"C283","city":"Sahiwal","years_exp":1,"raw_skills":["Machine Learning","HTML","python ","FastAPI","Node.js"],"resume_text":"Candidate with 1 years of experience. Skills: Machine Learning, HTML, python , FastAPI, Node.js"}
+{"candidate_id":"C284","city":"Islamabad","years_exp":3,"raw_skills":["FastAPI","Machine Learning","SQL","React"],"resume_text":"Candidate with 3 years of experience. Skills: FastAPI, Machine Learning, SQL, React"}
+{"candidate_id":"C285","city":"Sahiwal","years_exp":1,"raw_skills":["Data Analysis","HTML","FastAPI","python ","scikit-learn"],"resume_text":"Candidate with 1 years of experience. Skills: Data Analysis, HTML, FastAPI, python , scikit-learn"}
+{"candidate_id":"C286","city":"Remote","years_exp":0,"raw_skills":["Node.js","CSS","Data Analysis","python "],"resume_text":"Candidate with 0 years of experience. Skills: Node.js, CSS, Data Analysis, python "}
+{"candidate_id":"C287","city":"Sahiwal","years_exp":0,"raw_skills":["Git","Excel"],"resume_text":"Candidate with 0 years of experience. Skills: Git, Excel"}
+{"candidate_id":"C288","city":"Islamabad","years_exp":12,"raw_skills":["python ","scikit-learn","CSS"],"resume_text":"Candidate with 12 years of experience. Skills: python , scikit-learn, CSS"}
+{"candidate_id":"C289","city":"Multan","years_exp":1,"raw_skills":["python ","SQL","Machine Learning","Git"],"resume_text":"Candidate with 1 years of experience. Skills: python , SQL, Machine Learning, Git"}
+{"candidate_id":"C290","city":"Sahiwal","years_exp":2,"raw_skills":["Node.js","Python","SQL","Excel"],"resume_text":"Candidate with 2 years of experience. Skills: Node.js, Python, SQL, Excel"}
+{"candidate_id":"C291","city":"Remote","years_exp":0,"raw_skills":[],"resume_text":"Candidate with 0 years of experience. Skills: "}
+{"candidate_id":"C292","city":"Sahiwal","years_exp":0,"raw_skills":["FastAPI","python ","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: FastAPI, python , CSS"}
+{"candidate_id":"C293","city":"Islamabad","years_exp":0,"raw_skills":["scikit-learn","Git","FastAPI","python ","CSS"],"resume_text":"Candidate with 0 years of experience. Skills: scikit-learn, Git, FastAPI, python , CSS"}
+{"candidate_id":"C294","city":"Karachi","years_exp":0,"raw_skills":["HTML","React","python "],"resume_text":"Candidate with 0 years of experience. Skills: HTML, React, python "}
+{"candidate_id":"C295","city":"Remote","years_exp":5,"raw_skills":["FastAPI","Java","JavaScript"],"resume_text":"Candidate with 5 years of experience. Skills: FastAPI, Java, JavaScript"}
+{"candidate_id":"C296","city":"Lahore","years_exp":0,"raw_skills":["CSS","C++","Java"],"resume_text":"Candidate with 0 years of experience. Skills: CSS, C++, Java"}
+{"candidate_id":"C297","city":"Islamabad","years_exp":3,"raw_skills":["Git","SQL","FastAPI"],"resume_text":"Candidate with 3 years of experience. Skills: Git, SQL, FastAPI"}
+{"candidate_id":"C298","city":"Remote","years_exp":5,"raw_skills":["SQL","CSS","Git","JavaScript"],"resume_text":"Candidate with 5 years of experience. Skills: SQL, CSS, Git, JavaScript"}
+{"candidate_id":"C299","city":"Karachi","years_exp":0,"raw_skills":["Node.js","scikit-learn","HTML","Java"],"resume_text":"Candidate with 0 years of experience. Skills: Node.js, scikit-learn, HTML, Java"}
+{"candidate_id":"C300","city":"Islamabad","years_exp":2,"raw_skills":["React","C++","Python","Node.js"],"resume_text":"Candidate with 2 years of experience. Skills: React, C++, Python, Node.js"}
